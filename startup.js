@@ -19,6 +19,7 @@ function update(stage) {
   if (text !== lastText) label.textContent = lastText = text;
 }
 function fail(error) {
+  window.dispatchEvent(new CustomEvent('fan-load-error',{detail:error?.name || 'ResourceError'}));
   if (stopped) return;
   stopped = true;
   abort.abort();
@@ -42,6 +43,7 @@ async function download(path, size) {
     update();
   }
   if (bytes !== size) throw Error('Unexpected resource size: ' + path);
+  if(path==='Fan_under5.glb')performance.mark('fan-download-end');
   return new Blob(chunks, {type: response.headers.get('Content-Type') || ''});
 }
 let cursor = 0;
@@ -57,7 +59,7 @@ async function worker() {
 }
 window.fanStartup = {
   blob(path) {return blobs.get(path.replace(/^\.\//,''))},
-  mark(name) {milestones.add(name);update(name)},
+  mark(name) {if(name==='Model decoded')performance.mark('fan-decode-end');milestones.add(name);update(name)},
   finish() {
     if (stopped || received !== total || milestones.size !== 4) throw Error('Incomplete product frame');
     bar.value = 100;
