@@ -1,4 +1,165 @@
 <!doctype html><html lang="en">
-<script type="module" crossorigin src="/caixinmu/assets/showcase-Cdx-6NDK.js"></script>
+<link rel="modulepreload" crossorigin href="./assets/viewer-CwMRNz4S.js?rev=startup-2">
+<script>
+window.fanViewerReady = new Promise(resolve => {
+  window.addEventListener('fan-ready', () => {
+    document.querySelectorAll('[data-startup-control]').forEach(control => control.inert = false);
+    resolve();
+  }, {once:true});
+});
+</script>
+<script type="module" crossorigin src="/caixinmu/assets/showcase-Cdx-6NDK.js?rev=startup-2"></script>
 <link rel="modulepreload" crossorigin href="/caixinmu/assets/modulepreload-polyfill-P2Xu9kJm.js">
-<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Pedestal Fan</title><style>*{box-sizing:border-box}body{color:#101114;background:linear-gradient(#e4e4e4,#fff);margin:0;font:15px Inter,Arial,sans-serif}main{height:100dvh;position:relative}iframe{border:0;width:100%;height:100%;display:block}aside{width:min(34vw,410px);position:absolute;top:50%;left:64%;transform:translateY(-50%)}h1{color:#656365;letter-spacing:.06em;margin:0 0 16px;font-size:23px;line-height:.94}h1 strong{font-size:2.4em;display:block}.panel{background:#eceef3;border-radius:25px;grid-template-rows:5px minmax(0,1fr) 46px;gap:12px;height:255px;padding:14px;display:grid}.bars,.cards,nav,.steps{gap:8px;display:flex}.bars i{background:#c9cbd1;border-radius:8px;flex:1}.bars i.on{background:#2868ff}.cards>*{border-radius:21px;flex:1;min-width:0;padding:14px;overflow:hidden}.blade,.speed{flex-direction:column;justify-content:space-between;display:flex}.blade{color:#111;background:#fff}.speed{color:#fff;background:#101012}.track{flex:1;min-height:0;transition:transform .45s;display:flex}.slide{flex:0 0 100%;place-items:center;min-width:0;display:grid}.slide img{object-fit:contain;max-width:100%;height:100%;max-height:80px}.window{flex:1;min-height:0;display:flex;overflow:hidden}.blade button{color:inherit;cursor:pointer;text-align:left;background:0 0;border:0;padding:0;font-weight:700}.speed output{font-size:30px}.steps{gap:3px}.steps button{color:#fff;background:#37383b;border:0;border-radius:7px;flex:1;padding:7px 0}.steps button.active{background:#2868ff}.bars{padding:0 6px}nav{background:#d6d7dc;border-radius:40px;align-items:stretch;gap:5px;padding:3px}nav button,nav label{cursor:pointer;background:#fff;border:0;border-radius:30px;flex:1;place-items:center;font-size:12px;font-weight:700;display:grid;position:relative}nav button{color:#fff;background:#151515}nav input{opacity:0;cursor:pointer;width:100%;height:100%;position:absolute;inset:0}button{cursor:pointer}@media (width<=700px){main{display:block}iframe{height:100%}aside{width:100%;height:33.3333%;position:absolute;inset:auto 0 0;transform:none}h1{font-size:12px;position:fixed;top:12px;left:16px}.panel{grid-template-rows:5px minmax(0,1fr) clamp(34px,5.6dvh,50px);gap:clamp(6px,1.4dvh,12px);width:100%;height:100%;padding:clamp(9px,1.6dvh,16px)}}.panel:before{content:"";z-index:-1;border-radius:inherit;pointer-events:none;backdrop-filter:blur(12px)saturate(115%);position:absolute;inset:0}.panel{isolation:isolate;background:#dadfe98a;position:relative;overflow:hidden}.cards>article,nav,nav label,nav button,.steps button{box-shadow:inset 0 0 0 1px #ffffff3d}.blade,nav label{background:#ffffffc4}.speed,nav button{background:#090a0ee6}nav{background:#a5abb952}.steps button{background:#ffffff2b}.steps button.active,.bars i.on{background:#2362ffeb}.bars i{background:#747c8d4d}@media (width<=700px){aside{padding:8px max(8px,env(safe-area-inset-right)) max(8px,env(safe-area-inset-bottom)) max(8px,env(safe-area-inset-left));background:0 0}.panel{border-radius:17px}}.speed header{justify-content:space-between;align-items:center;min-height:28px;display:flex}#power{color:#92959b;background:0 0;border:0;border-radius:50%;place-items:center;width:44px;height:44px;margin:-8px -6px -8px 0;display:grid}#power[aria-pressed=true]{color:#fff}#power svg{width:25px;height:25px}#power:focus-visible{outline:2px solid #729aff}.cards{perspective:800px}.blade{touch-action:pan-y;user-select:none;backface-visibility:hidden}.blade img{pointer-events:none}.track{transition:none}.views{gap:5px;display:flex;position:absolute;top:0;right:0}.views button{color:#252629;background:#fafafaea;border:1px solid #8886;border-radius:13px;place-content:center;justify-items:center;width:clamp(35px,4vw,57px);height:48px;font:600 9px Arial;display:grid}.views svg{fill:none;stroke:currentColor;stroke-width:1.6px;width:19px;height:19px}.views [aria-pressed=true]{color:#fff;background:#252629}.room iframe{transform:translateZ(0)}.room aside{position:fixed;inset:16px 16px auto auto;transform:none}.room h1,.room .panel{display:none}@media (width<=700px){.views{position:fixed;top:10px;right:10px}.views button{width:43px;height:41px}.room aside{height:0}}@media (width>=701px) and (width<=900px){.views button{width:35px;height:35px;font-size:8px}}</style><main><iframe src="./viewer.html?showcase" title="Interactive pedestal fan"></iframe><aside><h1>PEDESTAL<strong>FAN</strong></h1><div class="views" role="group" aria-label="View"><button id="studioView" aria-pressed="true"><svg viewBox="0 0 24 24"><path d="m12 2 9 5v10l-9 5-9-5V7zM3 7l9 5 9-5m-9 5v10"/></svg>Studio View</button><button id="sceneView" aria-pressed="false"><svg viewBox="0 0 24 24"><path d="m2 11 10-9 10 9M5 9v12h14V9m-9 12v-7h4v7"/></svg>Scene View</button></div><section class="panel"><div class="bars" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i></div><div class="cards"><article class="blade"><b>Blades</b><div class="window"><div class="track"></div></div><button id="choose" title="Select this blade"></button></article><article class="speed"><header><b>Fan speed</b><button id="power" aria-label="Fan power" aria-pressed="false"><svg viewBox="-2 -2 36 36" fill="none" stroke="currentColor" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><g transform="rotate(0 16 16)"><path d="M15 14 C11 13 7 8 10 5 C13 2 18 4 17 8 C17 10 15 12 15 14Z"/></g><g transform="rotate(90 16 16)"><path d="M15 14 C11 13 7 8 10 5 C13 2 18 4 17 8 C17 10 15 12 15 14Z"/></g><g transform="rotate(180 16 16)"><path d="M15 14 C11 13 7 8 10 5 C13 2 18 4 17 8 C17 10 15 12 15 14Z"/></g><g transform="rotate(270 16 16)"><path d="M15 14 C11 13 7 8 10 5 C13 2 18 4 17 8 C17 10 15 12 15 14Z"/></g><circle cx="16" cy="16" r="1.8"/><path d="M16 0A16 16 0 0 1 29.7 24l-.6-3.1m.6 3.1 3-.7M16 32A16 16 0 0 1 2.3 8l.6 3.1M2.3 8l-3 .7"/></svg></button></header><output>Off</output><div class="steps"></div></article></div><nav><button id="home">Home</button></nav></section></aside></main></html>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Pedestal Fan</title><style>*{box-sizing:border-box}body{color:#101114;background:linear-gradient(#e4e4e4,#fff);margin:0;font:15px Inter,Arial,sans-serif}main{height:100dvh;position:relative}iframe{border:0;width:100%;height:100%;display:block}aside{width:min(34vw,410px);position:absolute;top:50%;left:64%;transform:translateY(-50%)}h1{color:#656365;letter-spacing:.06em;margin:0 0 16px;font-size:23px;line-height:.94}h1 strong{font-size:2.4em;display:block}.panel{background:#eceef3;border-radius:25px;grid-template-rows:5px minmax(0,1fr) 46px;gap:12px;height:255px;padding:14px;display:grid}.bars,.cards,nav,.steps{gap:8px;display:flex}.bars i{background:#c9cbd1;border-radius:8px;flex:1}.bars i.on{background:#2868ff}.cards>*{border-radius:21px;flex:1;min-width:0;padding:14px;overflow:hidden}.blade,.speed{flex-direction:column;justify-content:space-between;display:flex}.blade{color:#111;background:#fff}.speed{color:#fff;background:#101012}.track{flex:1;min-height:0;transition:transform .45s;display:flex}.slide{flex:0 0 100%;place-items:center;min-width:0;display:grid}.slide img{object-fit:contain;max-width:100%;height:100%;max-height:80px}.window{flex:1;min-height:0;display:flex;overflow:hidden}.blade button{color:inherit;cursor:pointer;text-align:left;background:0 0;border:0;padding:0;font-weight:700}.speed output{font-size:30px}.steps{gap:3px}.steps button{color:#fff;background:#37383b;border:0;border-radius:7px;flex:1;padding:7px 0}.steps button.active{background:#2868ff}.bars{padding:0 6px}nav{background:#d6d7dc;border-radius:40px;align-items:stretch;gap:5px;padding:3px}nav button,nav label{cursor:pointer;background:#fff;border:0;border-radius:30px;flex:1;place-items:center;font-size:12px;font-weight:700;display:grid;position:relative}nav button{color:#fff;background:#151515}nav input{opacity:0;cursor:pointer;width:100%;height:100%;position:absolute;inset:0}button{cursor:pointer}@media (width<=700px){main{display:block}iframe{height:100%}aside{width:100%;height:33.3333%;position:absolute;inset:auto 0 0;transform:none}h1{font-size:12px;position:fixed;top:12px;left:16px}.panel{grid-template-rows:5px minmax(0,1fr) clamp(34px,5.6dvh,50px);gap:clamp(6px,1.4dvh,12px);width:100%;height:100%;padding:clamp(9px,1.6dvh,16px)}}.panel:before{content:"";z-index:-1;border-radius:inherit;pointer-events:none;backdrop-filter:blur(12px)saturate(115%);position:absolute;inset:0}.panel{isolation:isolate;background:#dadfe98a;position:relative;overflow:hidden}.cards>article,nav,nav label,nav button,.steps button{box-shadow:inset 0 0 0 1px #ffffff3d}.blade,nav label{background:#ffffffc4}.speed,nav button{background:#090a0ee6}nav{background:#a5abb952}.steps button{background:#ffffff2b}.steps button.active,.bars i.on{background:#2362ffeb}.bars i{background:#747c8d4d}@media (width<=700px){aside{padding:8px max(8px,env(safe-area-inset-right)) max(8px,env(safe-area-inset-bottom)) max(8px,env(safe-area-inset-left));background:0 0}.panel{border-radius:17px}}.speed header{justify-content:space-between;align-items:center;min-height:28px;display:flex}#power{color:#92959b;background:0 0;border:0;border-radius:50%;place-items:center;width:44px;height:44px;margin:-8px -6px -8px 0;display:grid}#power[aria-pressed=true]{color:#fff}#power svg{width:25px;height:25px}#power:focus-visible{outline:2px solid #729aff}.cards{perspective:800px}.blade{touch-action:pan-y;user-select:none;backface-visibility:hidden}.blade img{pointer-events:none}.track{transition:none}.views{gap:5px;display:flex;position:absolute;top:0;right:0}.views button{color:#252629;background:#fafafaea;border:1px solid #8886;border-radius:13px;place-content:center;justify-items:center;width:clamp(35px,4vw,57px);height:48px;font:600 9px Arial;display:grid}.views svg{fill:none;stroke:currentColor;stroke-width:1.6px;width:19px;height:19px}.views [aria-pressed=true]{color:#fff;background:#252629}.room iframe{transform:translateZ(0)}.room aside{position:fixed;inset:16px 16px auto auto;transform:none}.room h1,.room .panel{display:none}@media (width<=700px){.views{position:fixed;top:10px;right:10px}.views button{width:43px;height:41px}.room aside{height:0}}@media (width>=701px) and (width<=900px){.views button{width:35px;height:35px;font-size:8px}}
+.panel::before{content:none}
+#productMenu .panel{
+ background-color:rgba(215,222,233,.47);
+ -webkit-backdrop-filter:blur(20px) saturate(112%);
+ backdrop-filter:blur(20px) saturate(112%);
+}
+.blade{background:rgba(255,255,255,.53)}
+.speed{background:rgba(19,20,26,.70)}
+nav{background:transparent;box-shadow:none;padding:0}
+#menuToggle{position:absolute;left:16px;bottom:16px;z-index:2;width:44px;height:44px;border:1px solid #fff9;border-radius:50%;background:#e1e5ed9c;backdrop-filter:blur(12px);color:#25262a;display:grid;place-items:center}
+#menuToggle svg{width:19px;height:19px;transition:transform .2s}
+#menuToggle[aria-expanded=false] svg{transform:rotate(180deg)}
+body.menu-hidden aside,.room #menuToggle{display:none}
+@media(max-width:700px){#menuToggle{bottom:calc(33.3333dvh + 4px);left:max(9px,env(safe-area-inset-left))}body.menu-hidden #menuToggle{bottom:max(9px,env(safe-area-inset-bottom))}}
+
+aside h1{display:none}
+.views,.room .views{position:fixed;inset:14px max(14px,env(safe-area-inset-right)) auto auto;flex-direction:column;gap:6px}
+main>.views{z-index:3}
+.menu-hidden main>.views{display:none}
+#menuToggle{width:44px;height:44px;background:transparent;border:0;backdrop-filter:none;left:calc(64% + 22px);bottom:calc(50% + 123px)}
+#menuToggle::before{content:'';position:absolute;inset:5px;background:#e7eaf0db;border-radius:50%;z-index:-1}
+#menuToggle{isolation:isolate}
+body.menu-hidden #menuToggle{left:22px;bottom:12px}
+.lift{position:absolute;left:clamp(16px,7vw,100px);top:47%;width:62px;height:100px;touch-action:none}
+.lift .ticks{position:absolute;inset:0;display:flex;flex-direction:column;justify-content:space-between;pointer-events:none}
+.ticks i{height:1.5px;background:#494b50;border-radius:2px}
+.lift output{position:absolute;right:3px;top:var(--level-top);transform:translateY(-50%);border-radius:20px;background:#161719;color:white;min-width:22px;height:31px;display:grid;place-items:center;font:600 12px Arial;pointer-events:none}
+.lift output:before{content:'';position:absolute;right:100%;width:32px;height:2px;background:#171819}
+.lift input{position:absolute;inset:-15px 0;width:100%;height:calc(100% + 30px);writing-mode:vertical-lr;direction:rtl;opacity:0;margin:0;cursor:ns-resize}
+.lift:has(input:focus-visible) output{box-shadow:0 0 0 2px white}
+.menu-hidden .lift,.room .lift{display:none}
+@media(max-width:700px){#menuToggle{left:max(10vw,18px);bottom:calc(33.3333dvh - 8px)}.lift{left:10vw;top:43%;height:clamp(55px,10dvh,98px)}.views button{width:41px;height:40px}}
+
+.panel{grid-template-rows:minmax(0,1fr) 46px;padding-top:30px;border-radius:17px;
+ mask:linear-gradient(#000 0 0) 0 0/30px 100% no-repeat,
+ url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 54 18'%3E%3Cpath d='M0 0 C8 0 9 2 13 7 C20 17 35 17 42 7 C46 2 47 0 54 0 V18 H0Z'/%3E%3C/svg%3E") 30px 0/54px 18px no-repeat,
+ linear-gradient(#000 0 0) 84px 0/100% 100% no-repeat,
+ linear-gradient(#000 0 0) 0 18px/100% 100% no-repeat}
+#menuToggle{left:calc(64% + 35px);bottom:calc(50% + 114.5px);padding:0}
+#menuToggle svg{width:15px;height:15px}
+@media(max-width:700px){.panel{grid-template-rows:minmax(0,1fr) clamp(34px,5.6dvh,50px)}
+#menuToggle{left:calc(max(8px,env(safe-area-inset-left)) + 35px);bottom:calc(33.3333dvh - 21px)}}
+.blade{display:grid;grid-template-rows:auto minmax(0,1fr) auto;row-gap:2px}.slide{position:relative;min-height:0}.slide img{position:absolute;inset:0;margin:auto;width:100%;height:100%;max-height:80px;object-fit:contain}.window,.track{min-width:0}.lift{width:64px}.lift .ticks{display:block}.lift .ticks i{position:absolute;left:0;transform:translateY(-50%);transform-origin:left center;background:#777574;border-radius:99px;height:1.55px}
+.lift output{left:0;right:auto;width:100%;height:auto;aspect-ratio:64/38;background:none;display:block;transition:top 180ms cubic-bezier(.2,.72,.25,1);filter:drop-shadow(0 2px 1.6px rgba(38,29,24,.19))}
+.lift output:before{display:none}.lift output svg{display:block;width:100%;height:100%;overflow:visible}.lift:has(input:focus-visible) output{box-shadow:none}.lift:has(input:focus-visible) text{text-decoration:underline}
+@media(prefers-reduced-motion:reduce){.lift output{transition:none}}.tilt{left:auto;right:3vw;width:80px}.tilt output{width:46px;height:23px;transform:translate(-100%,-50%);transition:top .18s ease-out,left .18s ease-out}.tilt .ticks i{background:#625f60}.tilt input{z-index:1}@media(prefers-reduced-motion:reduce){.tilt output{transition:none}}
+body:not(.room).menu-hidden #productMenu{display:block;pointer-events:none}
+#productMenu .panel{transform-origin:57px -9px;transition:transform 340ms cubic-bezier(.22,.72,.24,1),opacity 240ms ease,visibility 0s}
+.menu-hidden #productMenu .panel{transform:scale(.025);opacity:0;visibility:hidden;transition:transform 300ms cubic-bezier(.45,0,.75,.45),opacity 270ms ease-in,visibility 0s 300ms}
+#menuToggle{transition:left 320ms ease,bottom 320ms ease}
+@media(prefers-reduced-motion:reduce){#productMenu .panel,.menu-hidden #productMenu .panel,#menuToggle{transition:none}}
+
+#productMenu .panel{transform-origin:50% 100%;transition:none}
+body.menu-hidden #productMenu .panel{transition:none;transform:scale(.015,.025);visibility:visible;opacity:0}
+body.menu-hidden #menuToggle{left:calc(64% + min(17vw,205px) - 22px);bottom:calc(50% - 147px)}
+@media(max-width:700px){body.menu-hidden #menuToggle{left:calc(50% - 22px);bottom:max(6px,env(safe-area-inset-bottom))}}
+
+#productMenu:has(.palette:not([hidden])){z-index:1}nav{position:relative}
+.palette{position:absolute;bottom:100%;left:0;right:0;height:44px;display:flex;align-items:center;gap:6px;padding:0 3px 7px}
+.palette[hidden]{display:none}
+.palette::after{content:'';position:absolute;left:var(--tip);bottom:1px;transform:translateX(-50%);border:5px solid transparent;border-bottom:0;border-top-color:#484b53}
+.panel:has(.palette:not([hidden])) .cards{clip-path:inset(0 0 36px round 12px)}
+.palette input[type=range]{position:static;opacity:1;appearance:none;height:16px;min-width:0;border-radius:20px;margin:0;cursor:pointer}
+.palette .hue{flex:4;background:linear-gradient(90deg,red,#ff0,#0f0,#0ff,#00f,#f0f,red)}
+.palette .tone{flex:1;background:linear-gradient(90deg,#000,var(--mid),#fff)}
+.palette input::-webkit-slider-thumb{appearance:none;width:7px;height:20px;border:1px solid #fff;border-radius:5px;background:#4448}
+.palette button{display:block;flex:none;width:19px;height:19px;border-radius:50%;padding:0;box-shadow:0 0 0 1px #5553}
+@media(min-width:701px){body:not(.room) .tilt{top:auto;bottom:min(calc(50% + 142px),calc(100% - 154px))}} .palette{z-index:4}.palette .gray{flex:1.2;background:linear-gradient(90deg,var(--gray-color,#f00),#888)}.palette{--gray-color:hsl(0 100% 50%)} </style><main><iframe loading="eager" fetchpriority="high" src="./viewer.html?showcase&rev=startup-2" title="Interactive pedestal fan"></iframe><div class="views" inert data-startup-control role="group" aria-label="View"><button id="studioView" aria-pressed="true"><svg viewBox="0 0 24 24"><path d="m12 2 9 5v10l-9 5-9-5V7zM3 7l9 5 9-5m-9 5v10"/></svg>Studio View</button><button id="sceneView" aria-pressed="false"><svg viewBox="0 0 24 24"><path d="m2 11 10-9 10 9M5 9v12h14V9m-9 12v-7h4v7"/></svg>Scene View</button></div><aside id="productMenu" inert data-startup-control><section class="panel"><div class="cards"><article class="blade"><b>Blades</b><div class="window"><div class="track"></div></div><button id="choose" title="Select this blade"></button></article><article class="speed"><header><b>Fan speed</b><button id="power" aria-label="Fan power" aria-pressed="false"><svg viewBox="-2 -2 36 36" fill="none" stroke="currentColor" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><g transform="rotate(0 16 16)"><path d="M15 14 C11 13 7 8 10 5 C13 2 18 4 17 8 C17 10 15 12 15 14Z"/></g><g transform="rotate(90 16 16)"><path d="M15 14 C11 13 7 8 10 5 C13 2 18 4 17 8 C17 10 15 12 15 14Z"/></g><g transform="rotate(180 16 16)"><path d="M15 14 C11 13 7 8 10 5 C13 2 18 4 17 8 C17 10 15 12 15 14Z"/></g><g transform="rotate(270 16 16)"><path d="M15 14 C11 13 7 8 10 5 C13 2 18 4 17 8 C17 10 15 12 15 14Z"/></g><circle cx="16" cy="16" r="1.8"/><path d="M16 0A16 16 0 0 1 29.7 24l-.6-3.1m.6 3.1 3-.7M16 32A16 16 0 0 1 2.3 8l.6 3.1M2.3 8l-3 .7"/></svg></button></header><output>Off</output><div class="steps"></div></article></div><nav><button id="home">Home</button></nav></section></aside><button id="menuToggle" inert data-startup-control aria-controls="productMenu" aria-expanded="true" aria-label="Hide menu" title="Hide menu"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 9 7 7 7-7"/></svg></button><div class="lift" inert data-startup-control style="--level-top:0%"><div class="ticks" aria-hidden="true"><i style="width:21px;opacity:0.55"></i><i style="width:20px;opacity:0.515"></i><i style="width:19px;opacity:0.48000000000000004"></i><i style="width:18px;opacity:0.44500000000000006"></i><i style="width:17px;opacity:0.41000000000000003"></i><i style="width:16px;opacity:0.375"></i><i style="width:15px;opacity:0.34"></i><i style="width:14px;opacity:0.30500000000000005"></i><i style="width:13px;opacity:0.27"></i><i style="width:12px;opacity:0.235"></i><i style="width:11px;opacity:0.2"></i></div><output aria-hidden="true"><svg viewBox="0 0 64 38" aria-hidden="true"><path fill="#241b17" d="M.8 18.2H38.5Q41.6 16.8 41.6 13.2V11.2a11.2 11.2 0 0 1 22.4 0v15.6a11.2 11.2 0 0 1-22.4 0v-2Q41.6 21.1 38.5 19.8H.8a.8.8 0 0 1 0-1.6Z"/><text x="52.8" y="24" text-anchor="middle" fill="white" style="font:15px Arial">10</text></svg></output><input type="range" min="0" max="10" step="1" value="10" aria-label="Stand height"></div></main><script>
+const lift=document.querySelector('.lift'),heightControl=lift.querySelector('input');
+const ticks=[...lift.querySelectorAll('.ticks i')];
+ticks.forEach((tick,i)=>Object.assign(tick.style,{top:(i*10)+'%',width:(23-i*1.55)+'px',opacity:'1'}));
+let previousLevel=heightControl.valueAsNumber;
+heightControl.oninput=()=>{
+ const value=heightControl.valueAsNumber;
+ lift.style.setProperty('--level-top',(100-value*10)+'%');
+ lift.querySelector('output text').textContent=String(value);
+ if(!matchMedia('(prefers-reduced-motion: reduce)').matches){
+  const direction=Math.sign(value-previousLevel);
+  for(let step=1;step<=Math.abs(value-previousLevel);step++){
+   const tick=ticks[10-previousLevel-step*direction];
+   tick.getAnimations().forEach(animation=>animation.cancel());
+   tick.animate([{transform:'translateY(-50%) scaleX(1)'},{transform:'translateY(calc(-50% + '+(-direction*2)+'px)) scaleX(1.13)',offset:.35},{transform:'translateY(-50%) scaleX(1)'}],{duration:340,delay:(step-1)*12,easing:'ease-out'});
+  }
+ }
+ previousLevel=value;
+ document.querySelector('iframe').contentWindow.postMessage({type:'stand-height',value},location.origin);
+};
+const tilt=lift.cloneNode(true);tilt.classList.add('tilt');lift.after(tilt);
+const dial=tilt.querySelector('input'),marker=tilt.querySelector('output');
+dial.min=-15;dial.max=20;dial.value=0;dial.setAttribute('aria-label','Head tilt');
+marker.querySelector('svg').setAttribute('viewBox','0 0 46 24');
+marker.querySelector('path').setAttribute('d','M22 8Q24 11 28 11H45a1 1 0 0 1 0 2H28Q24 13 22 16A11.5 11.5 0 1 1 22 8Z');
+const label=marker.querySelector('text');label.setAttribute('x','11.5');label.setAttribute('y','15.5');label.style.fontSize='10px';
+const arc=t=>38+27*((t-.45)/.55)**2,width=t=>17-11*t,marks=[...tilt.querySelectorAll('i')];
+marks.forEach((m,i)=>{m.style.left=arc(i/10)+'px';m.style.width=width(i/10)+'px'});
+let old=6;
+function tiltInput(){const a=dial.valueAsNumber,t=(20-a)/35,n=Math.round(t*10);marker.style.top=t*100+'%';marker.style.left=arc(t)+width(t)+'px';label.textContent=a+'°';dial.setAttribute('aria-valuetext',a+' degrees');
+while(old!==n){old+=Math.sign(n-old);if(!matchMedia('(prefers-reduced-motion: reduce)').matches)marks[old].animate([{translate:'0 0'},{translate:'0 -2px'},{translate:'0 0'}],{duration:330})}
+document.querySelector('iframe').contentWindow.postMessage({type:'head-tilt',value:a},location.origin)}
+dial.oninput=tiltInput;tiltInput();
+const menuToggle=document.querySelector('#menuToggle');
+const panel=document.querySelector('#productMenu .panel');
+const menuMorph=panel.animate([
+ {offset:0,transform:'perspective(450px) rotateX(0deg) scale(1,1)',opacity:1},
+ {offset:.12,transform:'perspective(450px) rotateX(0deg) scale(1.018,1.035)',opacity:1},
+ {offset:.42,transform:'perspective(450px) rotateX(-24deg) scale(.82,.64)',opacity:1},
+ {offset:.72,transform:'perspective(450px) rotateX(-40deg) scale(.34,.39)',opacity:.94},
+ {offset:1,transform:'perspective(450px) rotateX(-48deg) scale(.015,.025)',opacity:0}
+],{duration:420,easing:'ease-in-out',fill:'both'});
+menuMorph.pause();menuMorph.currentTime=0;
+menuToggle.onclick=()=>{
+ const hidden=document.body.classList.toggle('menu-hidden');
+ if(matchMedia('(prefers-reduced-motion: reduce)').matches){menuMorph.pause();menuMorph.currentTime=hidden?420:0}
+ else{menuMorph.playbackRate=hidden?1:-1;menuMorph.play()}
+ document.querySelector('#productMenu').inert=hidden;
+ menuToggle.setAttribute('aria-expanded',String(!hidden));
+ menuToggle.title=hidden?'Show menu':'Hide menu';
+ menuToggle.setAttribute('aria-label',menuToggle.title);
+ const frame=document.querySelector('iframe').contentWindow;
+ frame.document.documentElement.toggleAttribute('data-full-product',hidden);
+ frame.dispatchEvent(new Event('resize'));
+};
+
+const nav=document.querySelector('nav'),palette=document.createElement('div');
+palette.className='palette';palette.hidden=true;
+palette.innerHTML='<input class="hue" type="range" min="0" max="360" aria-label="Hue"><input class="tone" type="range" min="0" max="100" aria-label="Lightness"><input class="gray" type="range" min="0" max="100" aria-label="Grayscale" title="Grayscale">';
+nav.append(palette);
+let target=null,saturation=1;
+const [hue,tone,gray]=palette.querySelectorAll('input');
+function syncPalette(){
+ const rgb=target.value.slice(1).match(/../g).map(c=>parseInt(c,16)/255),[r,g,b]=rgb,hi=Math.max(...rgb),lo=Math.min(...rgb),delta=hi-lo,l=(hi+lo)/2;
+ hue.value=delta?60*((hi===r?(g-b)/delta+6:hi===g?(b-r)/delta+2:(r-g)/delta+4)%6):0;
+ saturation=delta?delta/(1-Math.abs(2*l-1)):0;tone.value=l*100;gray.value=(1-saturation)*100;
+ palette.style.setProperty('--gray-color','hsl('+hue.value+' 100% '+tone.value+'%)');palette.style.setProperty('--mid','hsl('+hue.value+' '+saturation*100+'% 50%)');
+}
+function applyColor(hex){target.value=hex;target.dispatchEvent(new Event('input',{bubbles:true}))}
+function mixColor(){
+ const h=+hue.value,l=tone.value/100;
+ const channel=n=>{const k=(n+h/30)%12;return Math.round(255*(l-saturation*Math.min(l,1-l)*Math.max(-1,Math.min(k-3,9-k,1)))).toString(16).padStart(2,'0')};
+ applyColor('#'+[0,8,4].map(channel).join(''));palette.style.setProperty('--gray-color','hsl('+hue.value+' 100% '+tone.value+'%)');palette.style.setProperty('--mid','hsl('+h+' '+saturation*100+'% 50%)')
+}
+gray.oninput=()=>{saturation=1-gray.value/100;mixColor()};hue.oninput=()=>{if(!saturation){saturation=1;gray.value=0}mixColor()};tone.oninput=mixColor;
+for(const [name,color] of [['Black','#000000'],['Dark gray','#444444'],['White','#cac9c9']]){
+ const b=document.createElement('button');b.type='button';b.style.background=color;b.setAttribute('aria-label',name);b.onclick=()=>{applyColor(color);syncPalette()};palette.append(b)
+}
+function align(){if(!target)return;let a=target.parentElement.getBoundingClientRect(),b=nav.getBoundingClientRect();palette.style.setProperty('--tip',(a.left+a.width/2-b.left)+'px')}
+function closePalette(){palette.hidden=true;target=null}
+nav.addEventListener('click',e=>{const label=e.target.closest('label');if(!label)return;e.preventDefault();const input=label.querySelector('input');if(target===input)return closePalette();target=input;palette.hidden=false;syncPalette();align()},true);
+document.addEventListener('pointerdown',e=>{if(!nav.contains(e.target))closePalette()});
+document.addEventListener('keydown',e=>{if(e.key==='Escape'&&target){target.focus();closePalette()}});
+new ResizeObserver(align).observe(nav);
+</script></html>
